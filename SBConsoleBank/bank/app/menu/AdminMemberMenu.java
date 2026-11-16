@@ -20,6 +20,7 @@ public class AdminMemberMenu extends ConsoleMenu {
 			case 1 -> showAllMembers();
 			case 2 -> deleteMember();
 			case 0 -> {return;}
+			case -1 -> System.out.println("숫자를 입력해주세요");
 			default -> System.out.println("!! 메뉴에 있는 번호 선택 !!");
 			}
 		}

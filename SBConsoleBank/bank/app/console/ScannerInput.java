@@ -14,7 +14,11 @@ final public class ScannerInput {
 	public int readInt(String message) {
 		System.out.print(message);
 		String inStr = scanner.nextLine();
-		return Integer.parseInt(inStr);
+		try {
+			return Integer.parseInt(inStr);
+		} catch (NumberFormatException e) {
+			return -1;
+		}
 	}
 	
 	public boolean readYesNo(String message) {
@@ -22,17 +26,9 @@ final public class ScannerInput {
 			System.out.print(message + "(y/n)");
 			String in = scanner.nextLine().trim();
 			switch (in.toLowerCase()) {
-//			case "y" :
-//			case "yes" :
-//				return true;
-//			case "n" :
-//			case "no" :
-//				return false;
-//			default : 
-//				System.out.println("y 또는 n을 입력하세요~~~");
 			case "y", "yes" -> { return true; }
 			case "n", "no" -> { return false; }
-			default -> System.out.println("y 또는 n을 입력하세요~~~");
+			default -> System.out.println("y 또는 n을 입력하세요");
 			}
 		}
 		

@@ -20,6 +20,7 @@ public class AdminAccountMenu extends ConsoleMenu {
 			case 1 -> showAllAccounts();
 			case 2 -> showMemberAccounts();
 			case 0 -> {return;}
+			case -1 -> System.out.println("숫자를 입력해주세요");
 			default -> System.out.println("!! 메뉴에 있는 번호 선택 !!");
 			}
 		}

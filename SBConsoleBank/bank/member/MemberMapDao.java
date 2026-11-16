@@ -13,7 +13,7 @@ public class MemberMapDao implements MemberDao{
 	@Override
 	public boolean save(Member m) {
 		memberDB.put(m.getId(), m);
-		return false;
+		return true;
 	}
 
 	@Override
